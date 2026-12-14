@@ -1,0 +1,12 @@
+"check","up","down"
+"ORA matches a hypergeometric test",1,1
+"random lists with any term (%)",1,2
+"ORA terms, as reported",100,405
+"ORA terms, background: all annotated genes",149,398
+"ORA terms, no fold change cutoff",517,457
+"ORA terms, unpaired model",65,306
+"GSEA terms, as reported",56,25
+"GSEA terms, fewest over the seeds",52,23
+"GSEA terms, most over the seeds",77,38
+"GSEA terms reported that pass with every seed",45,18
+"terms found by both ORA and GSEA",18,21
