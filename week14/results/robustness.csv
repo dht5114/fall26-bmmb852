@@ -1,0 +1,17 @@
+check,detail,de_genes,recovered,recovered_percent
+original,all samples,972,972,100
+leave one out,without NT1,885,848,87.2
+leave one out,without NT2,871,839,86.3
+leave one out,without NT3,1039,908,93.4
+leave one out,without NaP1,869,822,84.6
+leave one out,without NaP2,907,852,87.7
+leave one out,without NaP3,857,815,83.8
+wrong groups,NT1+NT2+NaP1 vs NT3+NaP2+NaP3,0,NA,NA
+wrong groups,NT1+NT2+NaP2 vs NT3+NaP1+NaP3,0,NA,NA
+wrong groups,NT1+NT2+NaP3 vs NT3+NaP1+NaP2,0,NA,NA
+wrong groups,NT1+NT3+NaP1 vs NT2+NaP2+NaP3,0,NA,NA
+wrong groups,NT1+NT3+NaP2 vs NT2+NaP1+NaP3,0,NA,NA
+wrong groups,NT1+NT3+NaP3 vs NT2+NaP1+NaP2,0,NA,NA
+wrong groups,NT1+NaP1+NaP2 vs NT2+NT3+NaP3,0,NA,NA
+wrong groups,NT1+NaP1+NaP3 vs NT2+NT3+NaP2,0,NA,NA
+wrong groups,NT1+NaP2+NaP3 vs NT2+NT3+NaP1,0,NA,NA
